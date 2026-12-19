@@ -11,7 +11,7 @@ extreme: false
 
 Hey man, check it out. There's a new streaming service."
 
-"Let me guess: it's $7.99 without ads and $79.99 with."
+"Let me guess: it's $7.99 with ads and $79.99 without."
 
 "Actually it's just a flat 80 bucks."
 
