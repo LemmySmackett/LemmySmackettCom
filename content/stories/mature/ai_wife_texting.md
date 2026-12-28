@@ -55,7 +55,7 @@ mature: true
 
 “The nastiest shit she likes?”
 
-“Yeah, I had it analyze her whole Kindle library. To figure out her kinks.”
+“Yeah, I had it analyze her whole Jyndl library. To figure out her kinks.”
 
 “And you just let the AI do all that? On your girl.”
 
