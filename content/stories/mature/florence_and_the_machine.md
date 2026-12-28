@@ -39,7 +39,7 @@ Florence glances at the Salesman. "What's happening?"
 
 "I don't—"
 
-"You wouldn't happen to be a big Kindle reader, would you?"
+"You wouldn't happen to be a big Jyndl reader, would you?"
 
 "Um."
 
