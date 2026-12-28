@@ -37,7 +37,7 @@ The circle claps.
 
 "Pretty good. My boyfriend lets me read the appliance manuals we keep in a kitchen drawer. I think I'm starting to learn Chinese! Nihao! Diànyuán!"
 
-"Mhm." The Old Cruncher nods. "And do you have anyone monitoring your phone for Kindle purchases?"
+"Mhm." The Old Cruncher nods. "And do you have anyone monitoring your phone for Jyndl purchases?"
 
 Serena averts her eyes. "Well..."
 
